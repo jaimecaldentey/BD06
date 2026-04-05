@@ -1,0 +1,1 @@
+CALL delete_employee(1002);
